@@ -119,20 +119,26 @@ nav img{
     top: 0;
     right: 0;
     height: 100vh;
-    background-color: #857744f1;
     width: 0%;
     list-style: none;
     overflow: hidden;
     transition: .3s ease-in-out;
 }
 
+.mobile-contact a{
+    background: linear-gradient(rgb(255, 188, 63), rgb(182, 124, 17));
+    width: 250px;
+    border-radius: 10px;
+}
+
 .links-nav-mobile li{
     margin-bottom: 50px;
+    border-radius: 10px;
+    display: block;
 }
 
 .links-nav-mobile li a{
     text-decoration: none;
-    margin-right: 40px;
     color: rgb(0, 0, 0);
     font-size: 1.5rem;
     transition: .3s linear;
