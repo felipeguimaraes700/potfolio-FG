@@ -161,9 +161,3 @@
         display: block;
     }
 }
-
-@media (max-width: 380px) {
-    .links-nav-mobile.active {
-        width: 85%;
-    }
-}

@@ -1,10 +1,12 @@
 // menu mobile
+// MENU MOBILE
 
 const menuButton = document.querySelector('.container-menu');
 const menuMobile = document.querySelector('.links-nav-mobile');
 const overlay = document.querySelector('.menu-overlay');
 
 function toggleNav() {
+
     const isOpen = menuMobile.classList.contains('active');
 
     if (isOpen) {
@@ -15,22 +17,32 @@ function toggleNav() {
 }
 
 function openNav() {
+
     menuMobile.classList.add('active');
     menuButton.classList.add('active');
-    overlay.classList.add('active');
+
+    if (overlay) {
+        overlay.classList.add('active');
+    }
 
     menuButton.setAttribute('aria-expanded', 'true');
     menuButton.setAttribute('aria-label', 'Fechar menu');
+
     menuMobile.setAttribute('aria-hidden', 'false');
 }
 
 function closeNav() {
+
     menuMobile.classList.remove('active');
     menuButton.classList.remove('active');
-    overlay.classList.remove('active');
+
+    if (overlay) {
+        overlay.classList.remove('active');
+    }
 
     menuButton.setAttribute('aria-expanded', 'false');
     menuButton.setAttribute('aria-label', 'Abrir menu');
+
     menuMobile.setAttribute('aria-hidden', 'true');
 }
 

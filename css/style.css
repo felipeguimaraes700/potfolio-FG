@@ -160,25 +160,6 @@ nav img{
     color: white;
 }
 
-/* Ícones do menu mobile */
-.container-menu .abrir {
-    display: block;
-}
-
-.container-menu .fechar {
-    display: none;
-}
-
-/* Menu aberto: esconde o hambúrguer */
-.container-menu.active .abrir {
-    display: none;
-}
-
-/* Menu aberto: mostra somente o X */
-.container-menu.active .fechar {
-    display: block;
-}
-
 /* =========================================
    RESPONSIVIDADE - NAVEGAÇÃO
    ========================================= */
