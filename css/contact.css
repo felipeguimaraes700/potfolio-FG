@@ -196,6 +196,54 @@ form button {
     }
 }
 
+@media (min-width: 768px) and (min-width: 1224px){
+
+    .content-contact{
+        padding-left: 100px;
+    }
+
+    .content-contact p{
+        font-size: 1rem;
+    }
+
+    .content-contact h2{
+        font-size: 2rem;
+    }
+
+    .content-contact .text-contact{
+        font-size: 1rem;
+    }
+
+    .container-box-contact{
+        margin-bottom: 10px;
+    }
+
+    .content-form{
+        height: 400px;
+        padding: 40px;
+        width: 500px;
+    }
+
+    #contactForm{
+        width: 100%;
+    }
+
+    .form-group{
+        margin-top: 0px;
+    }
+
+    .form-group input{
+        height: 20px;
+    }
+
+    .form-group label{
+        font-size: 0.9rem;
+    }
+
+    #contactForm button{
+        margin-top: 20px;
+    }
+}
 
 /* CELULARES */
 @media (max-width: 767px) {
@@ -374,6 +422,9 @@ form button {
         font-size: 0.9rem;
     }
 }
+
+
+
 
 
 /* CELULARES PEQUENOS */

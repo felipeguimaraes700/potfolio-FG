@@ -96,6 +96,24 @@
     }
 }
 
+/* TABLETS E NOTEBOOKS MENORES */
+@media (min-width: 768px) and (min-width: 1224px){
+    
+    .container-about-text-left h2,
+    .container-about-text-right h2 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .container-about-text-left p,
+    .container-about-text-right p {
+        margin-top: 15px;
+        font-size: 0.9rem;
+        line-height: 1.7;
+    }
+    
+}
+
 
 /* CELULARES */
 @media (max-width: 767px) {

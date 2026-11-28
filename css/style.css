@@ -392,49 +392,11 @@ nav img{
 }
 
 
-/* ---------- CELULARES PEQUENOS ---------- */
-@media (max-width: 480px) {
-
-    nav {
-        height: 65px;
-    }
-
-    nav img {
-        width: 50px;
-    }
-
-    .container-menu {
-        top: 10px;
-        right: 10px;
-
-        width: 42px;
-        height: 42px;
-    }
-
-    .container-menu i {
-        font-size: 1.5rem;
-    }
-
-    .links-nav-mobile.active {
-        width: 88%;
-    }
-
-    .links-nav-mobile li {
-        margin-bottom: 30px;
-    }
-
-    .links-nav-mobile li a {
-        font-size: 1.2rem;
-    }
-}
-
 /* ========================================
    HOME RESPONSIVO
 ======================================== */
 
-/* TABLETS E NOTEBOOKS MENORES */
-@media (max-width: 1024px) {
-
+@media (min-width: 1225px) {
     .content-home {
         left: 7%;
         width: 65%;
@@ -455,6 +417,14 @@ nav img{
     .container-eyebrow {
         font-size: 0.85rem;
     }
+
+}
+
+
+/* TABLETS E NOTEBOOKS MENORES */
+@media (min-width: 768px) and (min-width: 1224px){
+    
+    
 }
 
 
