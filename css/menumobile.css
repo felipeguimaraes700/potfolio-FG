@@ -1,4 +1,5 @@
 /* BOTÃO MENU MOBILE */
+
 .container-menu {
     display: none;
     position: fixed;
@@ -14,23 +15,6 @@
 .container-menu i {
     font-size: 2rem;
     color: white;
-}
-
-/* ÍCONES */
-.container-menu .abrir {
-    display: block;
-}
-
-.container-menu .fechar {
-    display: none;
-}
-
-.container-menu.active .abrir {
-    display: none;
-}
-
-.container-menu.active .fechar {
-    display: block;
 }
 
 /* OVERLAY */

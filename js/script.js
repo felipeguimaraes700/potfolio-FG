@@ -1,9 +1,11 @@
-// menu mobile
 // MENU MOBILE
 
 const menuButton = document.querySelector('.container-menu');
 const menuMobile = document.querySelector('.links-nav-mobile');
 const overlay = document.querySelector('.menu-overlay');
+
+const abrir = document.querySelector('.abrir');
+const fechar = document.querySelector('.fechar');
 
 function toggleNav() {
 
@@ -19,33 +21,30 @@ function toggleNav() {
 function openNav() {
 
     menuMobile.classList.add('active');
-    menuButton.classList.add('active');
 
-    if (overlay) {
-        overlay.classList.add('active');
-    }
+    abrir.style.display = 'none';
+    fechar.style.display = 'block';
+
+    if (overlay) overlay.classList.add('active');
 
     menuButton.setAttribute('aria-expanded', 'true');
     menuButton.setAttribute('aria-label', 'Fechar menu');
-
     menuMobile.setAttribute('aria-hidden', 'false');
 }
 
 function closeNav() {
 
     menuMobile.classList.remove('active');
-    menuButton.classList.remove('active');
 
-    if (overlay) {
-        overlay.classList.remove('active');
-    }
+    abrir.style.display = 'block';
+    fechar.style.display = 'none';
+
+    if (overlay) overlay.classList.remove('active');
 
     menuButton.setAttribute('aria-expanded', 'false');
     menuButton.setAttribute('aria-label', 'Abrir menu');
-
     menuMobile.setAttribute('aria-hidden', 'true');
 }
-
 // Fechar menu com tecla ESC
 document.addEventListener('keydown', function(event) {
     if (event.key === 'Escape') {

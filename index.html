@@ -39,10 +39,12 @@
         </div>
 
         <!-- Botão do menu mobile -->
-        <button class="container-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile" onclick="toggleNav()">
+        <button class="container-menu" type="button" aria-label="Abrir menu" aria-expanded="false" onclick="toggleNav()">
+
             <i class="fas fa-bars abrir"></i>
-            <i class="fas fa-times fechar"></i>
-        </button> 
+            <i class="fas fa-times fechar" style="display: none;"></i>
+
+        </button>
 
         <!-- Menu mobile -->
         <ul class="links-nav-mobile" id="menu-mobile" aria-hidden="true">
