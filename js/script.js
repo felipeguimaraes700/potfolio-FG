@@ -1,24 +1,45 @@
+// menu mobile
+
+const menuButton = document.querySelector('.container-menu');
+const menuMobile = document.querySelector('.links-nav-mobile');
+const overlay = document.querySelector('.menu-overlay');
+
 function toggleNav() {
-    const menu = document.querySelector('.links-nav-mobile');
-    const button = document.querySelector('.container-menu');
+    const isOpen = menuMobile.classList.contains('active');
 
-    menu.classList.toggle('active');
-    button.classList.toggle('active');
+    if (isOpen) {
+        closeNav();
+    } else {
+        openNav();
+    }
+}
 
-    const isOpen = menu.classList.contains('active');
+function openNav() {
+    menuMobile.classList.add('active');
+    menuButton.classList.add('active');
+    overlay.classList.add('active');
 
-    button.setAttribute('aria-expanded', isOpen);
+    menuButton.setAttribute('aria-expanded', 'true');
+    menuButton.setAttribute('aria-label', 'Fechar menu');
+    menuMobile.setAttribute('aria-hidden', 'false');
 }
 
 function closeNav() {
-    const menu = document.querySelector('.links-nav-mobile');
-    const button = document.querySelector('.container-menu');
+    menuMobile.classList.remove('active');
+    menuButton.classList.remove('active');
+    overlay.classList.remove('active');
 
-    menu.classList.remove('active');
-    button.classList.remove('active');
-
-    button.setAttribute('aria-expanded', 'false');
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.setAttribute('aria-label', 'Abrir menu');
+    menuMobile.setAttribute('aria-hidden', 'true');
 }
+
+// Fechar menu com tecla ESC
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        closeNav();
+    }
+});
 
 //texto animado home-page
 const textos = [
