@@ -1,0 +1,188 @@
+#preloader {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: radial-gradient(
+        circle at center,
+        #181818,
+        #050505 75%
+    );
+
+    opacity: 1;
+    visibility: visible;
+
+    transition:
+        opacity 0.7s ease,
+        visibility 0.7s ease;
+}
+
+
+/* CONTEÚDO CENTRAL */
+
+.preloader-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 35px;
+}
+
+
+/* CONTAINER DOS CÍRCULOS */
+
+.preloader-circle {
+    position: relative;
+
+    width: 180px;
+    height: 180px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* LOGOTIPO */
+
+.preloader-logo {
+    width: 90px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* CÍRCULO EXTERNO */
+
+.loading-ring {
+    position: absolute;
+    inset: 0;
+
+    border: 3px solid transparent;
+    border-top-color: #ffd477;
+    border-bottom-color: #c49745;
+
+    border-radius: 50%;
+
+    filter: drop-shadow(
+        0 0 5px #c49745
+    );
+
+    animation: preloader-spin 1.5s linear infinite;
+}
+
+
+/* CÍRCULO INTERNO */
+
+.loading-ring-inner {
+    position: absolute;
+    inset: 12px;
+
+    border: 1px solid transparent;
+    border-left-color: #ffd477;
+    border-right-color: #8b652b;
+
+    border-radius: 50%;
+
+    animation: preloader-spin-reverse 2s linear infinite;
+}
+
+
+/* TEXTO */
+
+.preloader-content p {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 5px;
+
+    color: #c49745;
+
+    animation: preloader-pulse 1.5s ease-in-out infinite;
+}
+
+
+/* ANIMAÇÕES */
+
+@keyframes preloader-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes preloader-spin-reverse {
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes preloader-pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
+}
+
+
+/* DESAPARECIMENTO DO PRELOADER */
+
+#preloader.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+#preloader.hidden .loading-ring,
+#preloader.hidden .loading-ring-inner,
+#preloader.hidden p {
+    animation-play-state: paused;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 767px) {
+
+    .preloader-circle {
+        width: 140px;
+        height: 140px;
+    }
+
+    .preloader-logo {
+        width: 70px;
+    }
+
+    .preloader-content p {
+        font-size: 10px;
+        letter-spacing: 4px;
+    }
+
+}
+
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .loading-ring,
+    .loading-ring-inner,
+    .preloader-content p {
+        animation: none;
+    }
+
+}

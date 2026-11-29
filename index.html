@@ -14,9 +14,24 @@
             <link rel="stylesheet" href="css/projetos.css">
             <link rel="stylesheet" href="css/contact.css">
             <link rel="stylesheet" href="css/menumobile.css">
+            <link rel="stylesheet" href="css/preloading.css">
         
         </head>
         <body>
+
+        <!-- PRELOADER -->
+        <div id="preloader" role="status">
+            <div class="preloader-content">
+                <div class="preloader-circle">
+                    <div class="loading-ring"></div>
+                    <div class="loading-ring-inner"></div>
+                    <img class="preloader-logo" src="img/logoFG.png" alt="FG">
+                </div>
+                <p>CARREGANDO</p>
+            </div>
+        </div>
+
+
         <section id="navigation">
     <nav>
         <a href="#Home" class="logo-nav">
@@ -342,7 +357,7 @@
                 </div>
             </div>
         </section>
-        
+            <script src="js/preloading.js"></script>
             <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
             <script src="js/navactive.js"></script>
             <script src="js/testeroll.js"></script>
