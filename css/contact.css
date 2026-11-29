@@ -26,6 +26,13 @@
     background-image: linear-gradient(TO right, BLACK, rgba(0, 0, 0, 0));
 }
 
+.contact-desktop{
+    display: block;
+}
+.contact-mobile{
+    display: none;
+}
+
 .content-contact h2{
     font-size: 3rem;
     color: #c49745;
@@ -250,6 +257,15 @@ form button {
 
     /* Permite que a seção tenha altura suficiente
        para os contatos e o formulário */
+
+    .contact-desktop{
+        display: none;
+    }
+    
+    .contact-mobile{
+        display: block;
+    }
+
     #Contact.video-scroll {
         height: auto;
         min-height: 100vh;
