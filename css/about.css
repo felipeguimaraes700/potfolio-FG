@@ -202,3 +202,82 @@
         font-size: 0.68rem;
     }
 }
+
+/* ========================================
+   SOBRE — NOVO LAYOUT MOBILE
+======================================== */
+
+@media (max-width: 767px) {
+
+    /* Remove a altura extra do scroll cinematográfico */
+
+    #Sobre.video-scroll {
+        height: auto !important;
+        min-height: 100svh;
+    }
+
+    /* Imagem fixa de fundo */
+
+    #Sobre .holder {
+        position: relative !important;
+        top: auto !important;
+        height: auto !important;
+        min-height: 100svh;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 45px;
+        padding: 120px 7% 80px;
+        box-sizing: border-box;
+        background-image:linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),url("../img/xadrez-fundo.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    /* Esconde somente o vídeo do Sobre */
+
+    #Sobre .video-sobre-desktop {
+        display: none !important;
+    }
+
+    /* Coloca os textos um abaixo do outro */
+
+    #Sobre .container-about-text-left,
+    #Sobre .container-about-text-right {
+
+        position: relative !important;
+
+        top: auto !important;
+        left: auto !important;
+        right: auto !important;
+
+        width: 100%;
+        height: auto !important;
+
+        padding: 0 !important;
+        margin: 0;
+
+        box-sizing: border-box;
+
+        opacity: 1 !important;
+        transform: none !important;
+
+        background: none !important;
+
+        text-align: left;
+
+    }
+
+    /* Separação visual dos blocos */
+
+    #Sobre .container-about-text-right {
+
+        padding-top: 30px !important;
+
+        border-top: 1px solid rgba(196,151,69,0.45);
+
+    }
+
+}

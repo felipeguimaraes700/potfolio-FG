@@ -4,8 +4,20 @@ let ticking = false;
 
 function updateVideos() {
     videoSections.forEach(section => {
-        const video = section.querySelector("video");
-        const rect = section.getBoundingClientRect();
+
+    const isMobileFallback =
+        (section.id === "Home" || section.id === "Sobre") &&
+        window.matchMedia("(max-width: 1024px)").matches;
+
+    const video = isMobileFallback
+        ? null
+        : (
+            section.querySelector(
+                ".video-home-desktop, .video-sobre-desktop"
+            ) || section.querySelector("video")
+        );
+
+    const rect = section.getBoundingClientRect();
 
 
         // =========================================
@@ -36,8 +48,10 @@ function updateVideos() {
         // =========================================
 
         if (
+            video &&
             video.readyState >= 1 &&
-            video.duration
+            Number.isFinite(video.duration) &&
+            video.duration > 0
         ) {
 
             const newTime =
